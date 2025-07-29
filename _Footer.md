@@ -1,3 +1,4 @@
+![💻30DaysOfDevFusionLogo](https://github.com/user-attachments/assets/141b6c8d-cf49-41ab-ac9d-98ce6e25a6f1)
 # 🚀 30DaysOfDevFusion Challenge
 
 Welcome to my **#30DaysOfDevFusion** challenge!  
@@ -10,17 +11,8 @@ Over the next 30 days, I'll be building **30 unique projects**, exploring a fusi
 ## 🎯 Objective
 
 To level up my development skills by building **real-world, hands-on projects** daily — covering front-end, back-end, APIs, data handling, and intelligent systems.
-
 ---
-
-## 🗓️ Challenge Timeline
-
-📅 **Start Date**: July 1, 2025  
-📅 **End Date**: July 30, 2025  
-🏁 **Duration**: 30 Days — 30 Projects
-
----
-![Progress](https://img.shields.io/badge/Progress-7%2F30-brightgreen)
+![Progress](https://img.shields.io/badge/Progress-11%2F30-brightgreen)
 
 ## 📂 Project Tracker
 
@@ -34,9 +26,9 @@ To level up my development skills by building **real-world, hands-on projects** 
 | 6   | [📁 Dev Tool Box](./Day_6_Dev_Tool_Box) | React, JavaScript | ✅ Done |[View Post 🔗](https://www.linkedin.com/posts/vuppaladhadium-sai-samarth-saketh-036679201_30daysofdevfusion-devfusion-day6-activity-7347709090040582145-FhXr?utm_source=share&utm_medium=member_desktop&rcm=ACoAADOIy-oB5VvUIX7e3yGzeHJf-_xkXM2ZAqA) |06 July 2025 |Sunday |
 | 7   |[📁 BMI Calculator](./Day_7_BMI_Calculator) | Python | ✅ Done |[View Post 🔗](https://www.linkedin.com/posts/vuppaladhadium-sai-samarth-saketh-036679201_30daysofdevfusion-python-bmicalculator-activity-7348037130608132096-yU7A?utm_source=share&utm_medium=member_desktop&rcm=ACoAADOIy-oB5VvUIX7e3yGzeHJf-_xkXM2ZAqA) |07 July 2025 |Monday |
 | 8   | [📁 Text Summarizer](./Day_8_Text_Summarizer) | Python, NLP, Hugging Face |  ✅ Done |[View Post 🔗](https://www.linkedin.com/posts/vuppaladhadium-sai-samarth-saketh-036679201_30daysofdevfusion-python-nlp-activity-7348380809835270146-1bx7?utm_source=share&utm_medium=member_desktop&rcm=ACoAADOIy-oB5VvUIX7e3yGzeHJf-_xkXM2ZAqA) |08 July 2025 |Tuesday |
-| 9   | Unit Converter | C# | Coming Soon 🔜 | | | |
-| 10  | Notes App | .NET, Blazor | Coming Soon 🔜 | | | |
-| 11  | Expense Tracker | JavaScript, Chart.js | Coming Soon 🔜 | | | |
+| 9   | [📁 Unit Converter](./Day_9_Unit_Converter) |HTML, CSS, JS | ✅ Done |[View Post 🔗](https://www.linkedin.com/posts/vuppaladhadium-sai-samarth-saketh-036679201_30daysofdevfusion-javascript-webdevelopment-activity-7348781598797897728-FcFv?utm_source=share&utm_medium=member_desktop&rcm=ACoAADOIy-oB5VvUIX7e3yGzeHJf-_xkXM2ZAqA) |09 July 2025 |Wednesday |
+| 10  |  [📁 Notes App](./Day_10_Notes_App)| .NET, Blazor | ✅Done |[View Post 🔗](https://www.linkedin.com/posts/vuppaladhadium-sai-samarth-saketh-036679201_30daysofdevfusion-blazor-dotnet-activity-7355665324874100737-udwh?utm_source=share&utm_medium=member_desktop&rcm=ACoAADOIy-oB5VvUIX7e3yGzeHJf-_xkXM2ZAqA) |28 July 2025 |Monday |
+| 11  | [📁 Expense Tracker](./Day_11_Expense_Tracker) | JavaScript | ✅Done |[View Post 🔗](https://www.linkedin.com/posts/vuppaladhadium-sai-samarth-saketh-036679201_30daysofdevfusion-javascript-webdevelopment-activity-7356025889161162752-Jgs3/) | 29 July 2025 |Tuesday|
 | 12  | Speech to Text App | Python, SpeechRecognition | Coming Soon 🔜 | | | |
 | 13  | Blog API | Node.js, Express, MongoDB | Coming Soon 🔜 | | | |
 | 14  | Chatbot | Python, Flask, NLP | Coming Soon 🔜 | | | |
@@ -70,7 +62,7 @@ To level up my development skills by building **real-world, hands-on projects** 
 -  Python Scripting & Automation
 -  Machine Learning Models & Training
 -  C# & .NET Core APIs
--  Database Integration (MongoDB, SQLite, PostgreSQL)
+-  Database Integration
 -  Deployment & Git Version Control
 
 ---
@@ -78,7 +70,7 @@ To level up my development skills by building **real-world, hands-on projects** 
 ## 🧠 Daily Workflow
 
 Each day I will:
-1. Create a folder `DayX/`
+1. Create a folder `Day_X_Project_Name`
 2. Build and test the project
 3. Add a `README.md` inside that folder
 4. Commit and push to GitHub
@@ -96,7 +88,7 @@ Each day I will:
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
   </a>
 </p>
----
+
 
 ## 🏁 Stay Tuned
 

@@ -1,7 +1,5 @@
-
-# 💸 
 https://github.com/user-attachments/assets/3a95cb82-ecec-4a94-b982-bac67e927b80
-
+# 💸 Day 11 Expense Tracker
 
 ## 📝 Description
 

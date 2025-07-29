@@ -66,4 +66,3 @@ https://github.com/user-attachments/assets/17bf145b-d541-434c-ad95-17d327e82dcf
 
 [![View on LinkedIn](https://img.shields.io/badge/View%20on%20LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/posts/vuppaladhadium-sai-samarth-saketh-036679201_30daysofdevfusion-javascript-webdevelopment-activity-7346235877301395456-_70z?utm_source=share&utm_medium=member_desktop&rcm=ACoAADOIy-oB5VvUIX7e3yGzeHJf-_xkXM2ZAqA)
 
-✅ A fun and visually appealing project to practice working with **dates**, **timers**, **real-time DOM updates**, and **external APIs**!

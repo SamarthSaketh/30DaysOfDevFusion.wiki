@@ -1,6 +1,6 @@
 
 
-#  Stone Paper Scissors
+#  📌Day 24 – Stone Paper Scissors
 
 ## 📝 Description
 
@@ -14,7 +14,7 @@ Players compete against the computer, with the result of each round displayed in
 * 🎮 Play against the computer
 * 🖼️ Uses custom stone, paper, and scissors icons
 * 📊 Real-time score tracking
-* 🔄 Reset button to start fresh
+* 🔄 Reset button to start fresh again
 
 ---
 
@@ -23,9 +23,7 @@ Players compete against the computer, with the result of each round displayed in
 * **HTML**
 * **CSS**
 * **JavaScript**
-
 ---
-
 ## ⚙️ How to Run
 
 1. Download or clone the project folder

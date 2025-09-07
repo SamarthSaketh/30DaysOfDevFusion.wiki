@@ -4,15 +4,16 @@
 Welcome to my **#30DaysOfDevFusion** challenge!  
 Over the next 30 days, I'll be building **30 unique projects**, exploring a fusion of technologies including:
 
-> 💻 **Full Stack** | 🐍 **Python** | 🌐 **JavaScript** | ⚙️ **C# & .NET** | 🤖 **AI/ML**
+ 💻 **Full Stack** | 🐍 **Python** | 🌐 **JavaScript(JS)** | ⚙️ **C# & .NET** | 🤖 **AI/ML**
 
 ---
+
 
 ## 🎯 Objective
 
-To level up my development skills by building **real-world, hands-on projects** daily — covering front-end, back-end, APIs, data handling, and intelligent systems.
+To level up my development skills by building **real-world, hands-on projects** daily — covering front-end, back-end, APIs and intelligent systems.
 ---
-![Progress](https://img.shields.io/badge/Progress-29%2F30-brightgreen)
+![Progress](https://img.shields.io/badge/Progress-30%2F30-brightgreen)
 
 ## 📂 Project Tracker
 
@@ -46,7 +47,7 @@ To level up my development skills by building **real-world, hands-on projects** 
 | 26 | [📁Memory Game](./Day_26_Memory_Game) | JavaScript, HTML, CSS | ✅Done |[View Post🔗](https://www.linkedin.com/posts/vuppaladhadium-sai-samarth-saketh-036679201_30daysofdevfusion-javascript-webdevelopment-activity-7362184465546166272-rnVb?utm_source=share&utm_medium=member_desktop&rcm=ACoAADOIy-oB5VvUIX7e3yGzeHJf-_xkXM2ZAqA)| 13 August 2025 | Wednesday |
 | 27 | [📁 Pokemon Battle](./Day_27_Pokemon_Battle) | React | ✅Done  |[View Post🔗](https://www.linkedin.com/posts/vuppaladhadium-sai-samarth-saketh-036679201_30daysofdevfusion-reactjs-javascript-activity-7362537541733937153-vmzq?utm_source=share&utm_medium=member_desktop&rcm=ACoAADOIy-oB5VvUIX7e3yGzeHJf-_xkXM2ZAqA)| 14 August 2025 | Thursday |
 | 28 | [📁Keyboard Typing Test](./Day_28_Keyboard_Typing_Test) | React | ✅Done  |[View Post🔗](https://www.linkedin.com/posts/vuppaladhadium-sai-samarth-saketh-036679201_30daysofdevfusion-reactjs-javascript-activity-7362537541733937153-vmzq?utm_source=share&utm_medium=member_desktop&rcm=ACoAADOIy-oB5VvUIX7e3yGzeHJf-_xkXM2ZAqA)| 15 August 2025 | Friday |
-| 29 |Personal Portfolio Website | HTML, CSS, JavaScript | Coming Soon 🔜 |[View Post🔗]| 16 August 2025 | Saturday |
+| 29 |[📁Personal Portfolio Website](./Day_29_Personal_Portfolio) | Full Stack | ✅Done |[View Post🔗](https://www.linkedin.com/posts/vuppaladhadium-sai-samarth-saketh-036679201_30daysofdevfusion-fullstack-reactjs-activity-7370524323876409344-67nf?utm_source=share&utm_medium=member_desktop&rcm=ACoAADOIy-oB5VvUIX7e3yGzeHJf-_xkXM2ZAqA)| 07 September  2025 | Sunday |
 | 30 | [📁Project Showcase Site](./Day_30_Project_Showcase_Site) | Full Stack | ✅Done  |[View Post🔗](https://www.notion.so/Project-Showcase-Site-221e21d9cf82816197b0d572a249257d?v=221e21d9cf828100ab7d000cd363ae80&source=copy_link)| 21 August 2025 | Thursday |
 
 
@@ -73,7 +74,7 @@ Each day I will:
 2. Build and test the project
 3. Add a `README.md` inside that folder
 4. Commit and push to GitHub
-5. Share progress on [LinkedIn](https://www.linkedin.com/in/vuppaladhadium-sai-samarth-saketh-036679201/)
+5. Share progress on  [LinkedIn](https://www.linkedin.com/in/vuppaladhadium-sai-samarth-saketh-036679201/) Platform
 
 ---
 
@@ -93,6 +94,10 @@ Each day I will:
 
 This repo will be updated daily with cool, practical, and open-source-friendly projects!  
 Let’s build something amazing — one project at a time. 💪🔥
+
+
+
+
 
 
 
